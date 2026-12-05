@@ -24,7 +24,4 @@
 @media (min-width: 46rem) {
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .work-preview { aspect-ratio: 3 / 2; }
-  .featured { grid-column: 1 / -1; display: grid; grid-template-columns: 3fr 2fr; }
-  .featured .work-copy { justify-content: center; }
-  .featured .detail-copy { flex: none; }
 }
