@@ -9,7 +9,7 @@
   padding: 0;
   list-style: none;
 }
-.work { display: grid; grid-template-columns: minmax(0, 1fr); border: 1px solid var(--line); }
+.work { display: grid; grid-template-columns: minmax(0, 1fr); border-block-start: 1px solid var(--control); padding-block-start: clamp(1rem, 2vw, 1.75rem); }
 .work-preview {
   display: grid;
   place-items: center;
@@ -20,7 +20,7 @@
 .tuner { --backdrop: #44372c; }
 .vault { --backdrop: #303b47; }
 .work-copy { display: flex; flex-direction: column; align-items: start; justify-content: center; padding: clamp(1.25rem, 3vw, 2rem); }
-.work h2 { font-size: clamp(1.65rem, 3vw, 2.5rem); line-height: 1.15; margin-block-end: .65rem; }
+.work h2 { font: 500 clamp(1.8rem, 1.3rem + 2vw, 3rem)/1.15 var(--display); text-wrap: balance; margin-block-end: .65rem; }
 .work .text-link { margin-block-start: 1rem; }
 @container (min-width: 38rem) {
   .work { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }

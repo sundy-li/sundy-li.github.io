@@ -31,7 +31,7 @@
   <main class="shell" id="content" tabindex="-1">
     <section class="hero profile-hero">
       <div class="hero-heading">
-        <p class="eyebrow"><span class="marker" aria-hidden="true"></span> 个人主页</p>
+        <p class="eyebrow"><span class="marker" aria-hidden="true"></span> 开发者手记 / 深圳</p>
         <h1 class="hero-title" lang="en"><!-- profile:name -->Sundy Li<!-- /profile:name --></h1>
       </div>
       <div class="hero-copy">
@@ -49,7 +49,21 @@
       </figure>
     </section>
 
+    <section class="work-index" aria-labelledby="works-title">
+      <p class="eyebrow">01 / 个人项目</p>
+      <header class="index-heading">
+        <h2 id="works-title">精选作品</h2>
+        <a href="/zh/vibe/">完整画廊 <span aria-hidden="true">→</span></a>
+      </header>
+      <ul class="project-index" role="list">
+        <li><a href="https://rallycut-app.pages.dev/"><img src="/assets/vibe/rallycut.webp" width="1920" height="1128" alt=""><span><strong>RallyCut</strong><small>把一场乒乓球录像剪成回合集锦。</small></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://xianzhun.pages.dev/"><img src="/assets/vibe/xianzhun.webp" width="1440" height="900" alt="" loading="lazy"><span><strong>弦准 · Xianzhun</strong><small>拨弦调音，打开节拍器跟拍练习。</small></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://upass-vault.pages.dev/"><img src="/assets/vibe/upass-vault.png" width="1200" height="814" alt=""><span><strong>Upass</strong><small>在自己的设备上加密保存密码，离线也能查找。</small></span><i aria-hidden="true">↗</i></a></li>
+      </ul>
+    </section>
+
     <section class="playground" id="playground" aria-labelledby="playground-title" tabindex="-1">
+      <p class="eyebrow">02 / 交互实验</p>
       <header class="playground-heading">
         <div>
           <h2 id="playground-title" lang="en">SQL Playground</h2>
@@ -83,7 +97,7 @@ FROM profile;</textarea>
     </section>
 
     <section class="detail" id="databend">
-      <h2 class="section-heading"><!-- profile:project -->Databend<!-- /profile:project --></h2>
+      <h2 class="section-heading"><span class="eyebrow">03 / 开源工作</span><!-- profile:project -->Databend<!-- /profile:project --></h2>
       <p class="detail-copy"><!-- profile:work -->我在 <a href="https://github.com/datafuselabs">Datafuse Labs</a> 参与开发 <a href="https://github.com/databendlabs/databend">Databend</a>，一个用 Rust 构建的开源云原生数仓。早期也曾为 <a href="https://github.com/ClickHouse/ClickHouse">ClickHouse</a> 贡献代码。<!-- /profile:work --></p>
     </section>
   </main>
